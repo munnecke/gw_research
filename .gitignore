@@ -1,0 +1,17 @@
+# Virtual Environment
+gw_env/
+__pycache__/
+*.pyc
+
+# Data & Results
+ligo_data/
+cache/
+*.csv
+*.hdf5
+*.gwf
+*.fits
+
+# macOS junk
+.DS_Store
+*.fits
+
